@@ -1,4 +1,4 @@
-import { Outlet } from 'react-router-dom'
+import { Outlet, ScrollRestoration } from 'react-router-dom'
 import { BottomNav } from './BottomNav'
 
 export function AppLayout() {
@@ -8,6 +8,7 @@ export function AppLayout() {
         <Outlet />
       </main>
       <BottomNav />
+      <ScrollRestoration />
     </div>
   )
 }
